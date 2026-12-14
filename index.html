@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA | Premium Car Rental Europe & Ukraine</title>
+  <meta name="description" content="VELORA offers bespoke luxury and executive car rentals across Europe, Kyiv, Lviv, Chernivtsi, Warsaw, Prague, and Vienna. Drive beyond ordinary.">
+  <link rel="canonical" href="https://velora-rentals.example.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://velora-rentals.example.com/">
+  <meta property="og:title" content="VELORA | Drive Beyond Ordinary">
+  <meta property="og:description" content="Premium car rental, without compromise. Exceptional vehicles, flexible rental periods, white-glove concierge delivery.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VELORA | Premium Car Rental">
+  <meta name="twitter:description" content="Drive beyond ordinary with VELORA European luxury automotive fleet.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23c8a97e'>V</text></svg>">
+
+  <!-- Google Fonts: Cinzel (Display Luxury) & Plus Jakarta Sans (Clean European Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "name": "VELORA Premium Car Rental",
+    "image": "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80",
+    "description": "Premium and luxury car rental service operating across Kyiv, Lviv, Chernivtsi, Warsaw, Prague, and Vienna.",
+    "priceRange": "€€€€",
+    "telephone": "+380000000000",
+    "email": "concierge@velora.example",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "UA",
+      "addressLocality": "Kyiv"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "areaServed": ["Kyiv", "Lviv", "Chernivtsi", "Warsaw", "Prague", "Vienna"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- TOP CONCIERGE STATUS TICKER -->
+  <div class="top-status-bar" id="topStatusBar">
+    <div class="container top-status-content">
+      <div class="status-left">
+        <span class="status-pulse"></span>
+        <span class="status-text">European Concierge Line Active — Instant Airport &amp; Hotel Dispatch 24/7</span>
+      </div>
+      <a href="tel:+380000000000" class="status-link">+38 000 000 0000</a>
+    </div>
+  </div>
+
+  <!-- 1. HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="VELORA Home">
+        <span class="logo-mark">V</span>
+        <span class="logo-brand">VELORA</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#fleet" class="nav-link">Fleet</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#locations" class="nav-link">Locations</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button class="btn btn-link" id="contactHeaderBtn" type="button">Contact</button>
+        <button class="btn btn-primary" id="bookCarHeaderBtn" type="button">Book a Car</button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="hamburger-btn" id="mobileMenuToggle" type="button" aria-label="Open Menu" aria-expanded="false" aria-controls="mobileNav">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-content">
+      <div class="mobile-nav-header">
+        <span class="logo-brand">VELORA</span>
+        <button class="mobile-close-btn" id="mobileCloseBtn" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#fleet" class="mobile-nav-link">The Fleet</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#how-it-works" class="mobile-nav-link">How It Works</a></li>
+        <li><a href="#locations" class="mobile-nav-link">European Locations</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link">Client Reviews</a></li>
+        <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <button class="btn btn-primary btn-block" id="mobileBookBtn" type="button">Reserve Vehicle</button>
+        <div class="mobile-contact-info">
+          <p>Private Concierge 24/7</p>
+          <a href="tel:+380000000000">+38 000 000 0000</a>
+          <a href="mailto:concierge@velora.example">concierge@velora.example</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+
+    <!-- 2. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-media-wrapper">
+        <img 
+          src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=2100&q=85" 
+          alt="Luxury black sports sedan parked at dusk with ambient European city lights" 
+          class="hero-bg-img"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge reveal-item">
+            <span class="badge-dot"></span>
+            <span class="badge-text">EXCLUSIVE EUROPEAN COLLECTION</span>
+          </div>
+
+          <h1 class="hero-title reveal-item">DRIVE BEYOND ORDINARY.</h1>
+
+          <p class="hero-tagline reveal-item">Premium car rental, without compromise.</p>
+
+          <p class="hero-description reveal-item">
+            Exceptional vehicles. Flexible rental. Personal service. Handcrafted itineraries and white-glove concierge delivery across Europe’s premier capitals.
+          </p>
+
+          <div class="hero-buttons reveal-item">
+            <a href="#fleet" class="btn btn-primary btn-lg">Explore Fleet</a>
+            <button class="btn btn-outline btn-lg" id="heroRequestBtn" type="button">Request a Car</button>
+          </div>
+        </div>
+
+        <a href="#booking-bar" class="scroll-indicator" aria-label="Scroll to explore quick booking">
+          <span class="scroll-text">SCROLL TO EXPLORE</span>
+          <div class="scroll-line">
+            <span class="scroll-dot"></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. QUICK BOOKING BAR -->
+    <section class="booking-bar-section" id="booking-bar">
+      <div class="container">
+        <div class="booking-bar-card">
+          <form class="booking-bar-form" id="quickBookingForm">
+            <div class="booking-field">
+              <label for="quickPickup" class="field-label">Pick-up Location</label>
+              <div class="select-wrapper">
+                <select id="quickPickup" name="pickupLocation" class="field-input" required>
+                  <option value="" disabled selected>Select location</option>
+                  <option value="Kyiv">Kyiv (Boryspil / City Center)</option>
+                  <option value="Lviv">Lviv (Danylo Halytskyi / Center)</option>
+                  <option value="Chernivtsi">Chernivtsi (VIP Terminal)</option>
+                  <option value="Warsaw">Warsaw (Chopin VIP Lounge)</option>
+                  <option value="Prague">Prague (Václav Havel VIP)</option>
+                  <option value="Vienna">Vienna (Schwechat Executive)</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+
+            <div class="booking-field">
+              <label for="quickDropoff" class="field-label">Drop-off Location</label>
+              <div class="select-wrapper">
+                <select id="quickDropoff" name="dropoffLocation" class="field-input" required>
+                  <option value="" disabled selected>Select return city</option>
+                  <option value="Same as Pick-up">Same as Pick-up Location</option>
+                  <option value="Kyiv">Kyiv</option>
+                  <option value="Lviv">Lviv</option>
+                  <option value="Chernivtsi">Chernivtsi</option>
+                  <option value="Warsaw">Warsaw</option>
+                  <option value="Prague">Prague</option>
+                  <option value="Vienna">Vienna</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+
+            <div class="booking-field">
+              <label for="quickPickupDate" class="field-label">Pick-up Date</label>
+              <input type="date" id="quickPickupDate" name="pickupDate" class="field-input" required>
+            </div>
+
+            <div class="booking-field">
+              <label for="quickReturnDate" class="field-label">Return Date</label>
+              <input type="date" id="quickReturnDate" name="returnDate" class="field-input" required>
+            </div>
+
+            <div class="booking-field">
+              <label for="quickVehicleType" class="field-label">Vehicle Type</label>
+              <div class="select-wrapper">
+                <select id="quickVehicleType" name="vehicleType" class="field-input" required>
+                  <option value="All Fleet">All Vehicle Classes</option>
+                  <option value="Luxury Sedan">Luxury Sedan (S-Class)</option>
+                  <option value="Executive Sedan">Executive Sedan (BMW 7)</option>
+                  <option value="Sport Coupe">Sport Coupe (Porsche 911)</option>
+                  <option value="Premium SUV">Premium SUV (Range Rover)</option>
+                  <option value="Super Sport">Super Sport (Mercedes-AMG)</option>
+                  <option value="Executive Sport">Executive Sport (BMW M5)</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+
+            <div class="booking-field booking-submit-wrapper">
+              <button type="submit" class="btn btn-primary btn-block" id="checkAvailabilityBtn">
+                <span>Check Availability</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TRUST / VALUE SECTION -->
+    <section class="stats-section" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card" data-reveal>
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="50">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-divider"></div>
+            <h3 class="stat-title">Premium Vehicles</h3>
+            <p class="stat-desc">Handpicked flagship sedans, grand tourers, and performance SUVs.</p>
+          </div>
+
+          <div class="stat-card" data-reveal>
+            <div class="stat-number-wrapper">
+              <span class="stat-number-text">24/7</span>
+            </div>
+            <div class="stat-divider"></div>
+            <h3 class="stat-title">Concierge Support</h3>
+            <p class="stat-desc">Personal mobility managers ready for airport and hotel dispatch.</p>
+          </div>
+
+          <div class="stat-card" data-reveal>
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-divider"></div>
+            <h3 class="stat-title">European Locations</h3>
+            <p class="stat-desc">Seamless cross-border drop-offs across Ukraine and Central Europe.</p>
+          </div>
+
+          <div class="stat-card" data-reveal>
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="4.9" data-decimals="1">0.0</span>
+              <span class="stat-suffix">/5</span>
+            </div>
+            <div class="stat-divider"></div>
+            <h3 class="stat-title">Client Rating</h3>
+            <p class="stat-desc">Excellence verified by discerning diplomats, executives, and travelers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FLEET SECTION -->
+    <section class="fleet-section" id="fleet">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge">DISTINGUISHED AUTOMOTIVE EXCELLENCE</span>
+          <h2 class="section-title">THE FLEET</h2>
+          <p class="section-subtitle">Choose the car that matches your journey.</p>
+        </div>
+
+        <!-- Filter Categories -->
+        <div class="fleet-filter-wrapper" data-reveal>
+          <ul class="fleet-filters" role="tablist" aria-label="Fleet category filters">
+            <li role="presentation"><button type="button" class="filter-btn active" data-category="all" role="tab" aria-selected="true">All</button></li>
+            <li role="presentation"><button type="button" class="filter-btn" data-category="luxury" role="tab" aria-selected="false">Luxury</button></li>
+            <li role="presentation"><button type="button" class="filter-btn" data-category="sport" role="tab" aria-selected="false">Sport</button></li>
+            <li role="presentation"><button type="button" class="filter-btn" data-category="suv" role="tab" aria-selected="false">SUV</button></li>
+            <li role="presentation"><button type="button" class="filter-btn" data-category="executive" role="tab" aria-selected="false">Executive</button></li>
+          </ul>
+        </div>
+
+        <!-- Fleet Grid (populated by JS with smooth animations) -->
+        <div class="fleet-grid" id="fleetGrid">
+          <!-- Populated by script.js -->
+        </div>
+
+        <!-- Fleet Bottom Note -->
+        <div class="fleet-bottom-note text-center" data-reveal>
+          <p>Looking for a bespoke vehicle or armored executive convoy? <button type="button" class="inline-link" id="bespokeRequestBtn">Contact our Private Client Desk</button>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EXPERIENCE SECTION -->
+    <section class="experience-section" id="experience">
+      <div class="container-fluid experience-container">
+        <div class="experience-split">
+          <!-- Left Media -->
+          <div class="experience-media" data-reveal>
+            <div class="experience-image-card">
+              <img 
+                src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=1400&q=80" 
+                alt="Detailed stitched Nappa leather interior with warm ambient dashboard lighting" 
+                loading="lazy" 
+                class="experience-img"
+              >
+              <div class="experience-img-badge">
+                <span class="badge-title">VIP STANDARDS</span>
+                <span class="badge-caption">Meticulously Detailed Before Every Journey</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="experience-content" data-reveal>
+            <div class="experience-content-inner">
+              <span class="section-badge">WHITE-GLOVE HOSPITALITY</span>
+              <h2 class="editorial-headline">MORE THAN A RENTAL.</h2>
+              <p class="editorial-subhead">Your journey deserves more than a set of keys.</p>
+
+              <p class="editorial-body">
+                At VELORA, mobility is reimagined as an unhurried, discreet luxury experience. From the instant your flight touches down to your final destination, we ensure effortless comfort, absolute privacy, and mechanical perfection.
+              </p>
+
+              <div class="experience-pillars">
+                <div class="pillar-item">
+                  <div class="pillar-index">01</div>
+                  <div class="pillar-info">
+                    <h3 class="pillar-title">Carefully Selected Vehicles</h3>
+                    <p class="pillar-desc">Only current-generation flagship specifications with ultra-low mileage and bespoke interior packages.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <div class="pillar-index">02</div>
+                  <div class="pillar-info">
+                    <h3 class="pillar-title">Flexible Rental Periods</h3>
+                    <p class="pillar-desc">Effortless transitions from single-day European city visits to long-term multi-month corporate contracts.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <div class="pillar-index">03</div>
+                  <div class="pillar-info">
+                    <h3 class="pillar-title">Airport Delivery</h3>
+                    <p class="pillar-desc">Direct runway tarmac or private aviation VIP terminal handovers with expedited luggage assistance.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <div class="pillar-index">04</div>
+                  <div class="pillar-info">
+                    <h3 class="pillar-title">Professional Concierge</h3>
+                    <p class="pillar-desc">A personal mobility director assigned to coordinate vehicle setup, route planning, and bespoke amenities.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <div class="pillar-index">05</div>
+                  <div class="pillar-info">
+                    <h3 class="pillar-title">24/7 Dedicated Support</h3>
+                    <p class="pillar-desc">Multilingual concierge assistance available at all hours for immediate route changes or assistance.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SERVICES SECTION -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge">TAILORED SOLUTIONS</span>
+          <h2 class="section-title">BESPOKE SERVICES</h2>
+          <p class="section-subtitle">Designed around the exacting demands of global leaders and travelers.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card" data-reveal>
+            <div class="service-icon-box">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Airport Delivery</h3>
+            <p class="service-desc">We deliver your vehicle directly to the airport VIP terminal. Zero queueing, zero counters—drive off within minutes of deplaning.</p>
+            <span class="service-tag">Kyiv • Lviv • Warsaw • Vienna</span>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card" data-reveal>
+            <div class="service-icon-box">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M9 7h1m-1 4h1m-1 4h1m4-8h1m-1 4h1m-1 4h1M10 21v-4a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2v4"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Hotel Delivery</h3>
+            <p class="service-desc">Your car is meticulously prepared and waiting at the hotel portico upon check-in. Seamless key handover through the front concierge.</p>
+            <span class="service-tag">5-Star &amp; Luxury Residences</span>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card" data-reveal>
+            <div class="service-icon-box">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Personal Concierge</h3>
+            <p class="service-desc">Dedicated assistance throughout your entire rental. Route planning, cross-border permits, child safety seats, and 24/7 priority support.</p>
+            <span class="service-tag">Dedicated Manager</span>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card" data-reveal>
+            <div class="service-icon-box">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/>
+                <line x1="16" x2="16" y1="2" y2="6"/>
+                <line x1="8" x2="8" y1="2" y2="6"/>
+                <line x1="3" x2="21" y1="10" y2="10"/>
+                <path d="m9 16 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Long-Term Rental</h3>
+            <p class="service-desc">Flexible solutions for extended stays, seasonal travel, or corporate relocations with preferential monthly rates and priority vehicle rotation.</p>
+            <span class="service-tag">1 to 12+ Months</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. HOW IT WORKS -->
+    <section class="steps-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge">EFFORTLESS MOBILITY</span>
+          <h2 class="section-title">HOW IT WORKS</h2>
+          <p class="section-subtitle">Three intuitive steps to effortless European driving.</p>
+        </div>
+
+        <div class="steps-container">
+          <div class="steps-progress-line" aria-hidden="true"></div>
+
+          <div class="steps-grid">
+            <!-- Step 1 -->
+            <div class="step-card" data-reveal>
+              <div class="step-number-node">
+                <span class="step-num">01</span>
+              </div>
+              <h3 class="step-card-title">Choose Your Car</h3>
+              <p class="step-card-desc">Browse our curated fleet of flagship sedans, sports coupes, and SUVs. Select your preferred performance trim and specifications.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step-card" data-reveal>
+              <div class="step-number-node">
+                <span class="step-num">02</span>
+              </div>
+              <h3 class="step-card-title">Tell Us Your Details</h3>
+              <p class="step-card-desc">Select your arrival terminal, schedule, and custom requirements. Our concierge confirms your itinerary within minutes.</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step-card" data-reveal>
+              <div class="step-number-node">
+                <span class="step-num">03</span>
+              </div>
+              <h3 class="step-card-title">Drive Away</h3>
+              <p class="step-card-desc">Meet your personal representative for an expedited white-glove handover. Keys in hand, pristine fuel tank, drive without limits.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. LOCATIONS -->
+    <section class="locations-section" id="locations">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge">STRATEGIC EUROPEAN HUBS</span>
+          <h2 class="section-title">OUR LOCATIONS</h2>
+          <p class="section-subtitle">Seamless mobility across Central Europe and Ukraine.</p>
+        </div>
+
+        <div class="locations-layout">
+          <!-- City Cards Column -->
+          <div class="cities-list" data-reveal>
+            <!-- Kyiv -->
+            <div class="city-card active" data-city="kyiv" tabindex="0" role="button" aria-pressed="true">
+              <div class="city-header">
+                <h3 class="city-name">Kyiv</h3>
+                <span class="city-country">Ukraine</span>
+              </div>
+              <p class="city-hub">Boryspil VIP Lounge &amp; Zhulyany Executive</p>
+              <div class="city-meta">
+                <span class="city-badge">Primary Hub</span>
+                <span class="city-time">15 min delivery</span>
+              </div>
+            </div>
+
+            <!-- Lviv -->
+            <div class="city-card" data-city="lviv" tabindex="0" role="button" aria-pressed="false">
+              <div class="city-header">
+                <h3 class="city-name">Lviv</h3>
+                <span class="city-country">Ukraine</span>
+              </div>
+              <p class="city-hub">Danylo Halytskyi Airport &amp; Old Town Concierge</p>
+              <div class="city-meta">
+                <span class="city-badge">Hub Station</span>
+                <span class="city-time">20 min delivery</span>
+              </div>
+            </div>
+
+            <!-- Chernivtsi -->
+            <div class="city-card" data-city="chernivtsi" tabindex="0" role="button" aria-pressed="false">
+              <div class="city-header">
+                <h3 class="city-name">Chernivtsi</h3>
+                <span class="city-country">Ukraine</span>
+              </div>
+              <p class="city-hub">VIP Transfer &amp; Romanian Border Transit Terminal</p>
+              <div class="city-meta">
+                <span class="city-badge">Regional Office</span>
+                <span class="city-time">30 min delivery</span>
+              </div>
+            </div>
+
+            <!-- Warsaw -->
+            <div class="city-card" data-city="warsaw" tabindex="0" role="button" aria-pressed="false">
+              <div class="city-header">
+                <h3 class="city-name">Warsaw</h3>
+                <span class="city-country">Poland</span>
+              </div>
+              <p class="city-hub">Chopin Airport VIP Terminal &amp; Raffles Europejski</p>
+              <div class="city-meta">
+                <span class="city-badge">EU Hub</span>
+                <span class="city-time">15 min delivery</span>
+              </div>
+            </div>
+
+            <!-- Prague -->
+            <div class="city-card" data-city="prague" tabindex="0" role="button" aria-pressed="false">
+              <div class="city-header">
+                <h3 class="city-name">Prague</h3>
+                <span class="city-country">Czech Republic</span>
+              </div>
+              <p class="city-hub">Václav Havel Airport &amp; Four Seasons Portico</p>
+              <div class="city-meta">
+                <span class="city-badge">EU Hub</span>
+                <span class="city-time">20 min delivery</span>
+              </div>
+            </div>
+
+            <!-- Vienna -->
+            <div class="city-card" data-city="vienna" tabindex="0" role="button" aria-pressed="false">
+              <div class="city-header">
+                <h3 class="city-name">Vienna</h3>
+                <span class="city-country">Austria</span>
+              </div>
+              <p class="city-hub">Vienna International VIP &amp; Park Hyatt Vienna</p>
+              <div class="city-meta">
+                <span class="city-badge">EU Central Hub</span>
+                <span class="city-time">15 min delivery</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stylized Interactive Map Column -->
+          <div class="map-interactive-container" data-reveal>
+            <div class="map-card">
+              <div class="map-header">
+                <div class="map-status">
+                  <span class="radar-dot"></span>
+                  <span class="radar-text" id="activeMapCityLabel">Viewing: Kyiv Hub</span>
+                </div>
+                <span class="map-badge">DISPATCH RADAR</span>
+              </div>
+
+              <!-- Stylized Vector Map of Central/Eastern Europe -->
+              <div class="vector-map-frame" id="vectorMap">
+                <svg viewBox="0 0 800 560" class="europe-map-svg" aria-label="Interactive map of VELORA European rental locations">
+                  <defs>
+                    <linearGradient id="routeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#c8a97e" stop-opacity="0.8"/>
+                      <stop offset="100%" stop-color="#c8a97e" stop-opacity="0.2"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Abstract Grid Base -->
+                  <g class="map-grid-lines" opacity="0.12" stroke="#ffffff" stroke-width="0.8">
+                    <line x1="100" y1="0" x2="100" y2="560"/>
+                    <line x1="200" y1="0" x2="200" y2="560"/>
+                    <line x1="300" y1="0" x2="300" y2="560"/>
+                    <line x1="400" y1="0" x2="400" y2="560"/>
+                    <line x1="500" y1="0" x2="500" y2="560"/>
+                    <line x1="600" y1="0" x2="600" y2="560"/>
+                    <line x1="700" y1="0" x2="700" y2="560"/>
+                    <line x1="0" y1="100" x2="800" y2="100"/>
+                    <line x1="0" y1="200" x2="800" y2="200"/>
+                    <line x1="0" y1="300" x2="800" y2="300"/>
+                    <line x1="0" y1="400" x2="800" y2="400"/>
+                    <line x1="0" y1="500" x2="800" y2="500"/>
+                  </g>
+
+                  <!-- Abstract European Land Contours -->
+                  <path class="map-contour" d="M 120 180 Q 220 140, 310 160 T 450 120 T 650 140 Q 720 220, 710 320 T 580 440 T 410 420 T 260 400 T 150 320 Z" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)" stroke-width="1.5" />
+
+                  <!-- Connecting Transit Corridor Lines -->
+                  <g class="transit-lines" stroke="url(#routeGradient)" stroke-width="1.5" stroke-dasharray="4 4">
+                    <!-- Vienna to Prague -->
+                    <line x1="290" y1="320" x2="260" y2="240" />
+                    <!-- Prague to Warsaw -->
+                    <line x1="260" y1="240" x2="430" y2="190" />
+                    <!-- Warsaw to Lviv -->
+                    <line x1="430" y1="190" x2="520" y2="290" />
+                    <!-- Lviv to Kyiv -->
+                    <line x1="520" y1="290" x2="650" y2="250" />
+                    <!-- Lviv to Chernivtsi -->
+                    <line x1="520" y1="290" x2="550" y2="380" />
+                    <!-- Vienna to Lviv -->
+                    <line x1="290" y1="320" x2="520" y2="290" opacity="0.4" />
+                  </g>
+
+                  <!-- Interactive City Pins -->
+                  <!-- Prague -->
+                  <g class="map-pin-group" data-city-pin="prague" transform="translate(260, 240)">
+                    <circle class="pin-pulse" r="16"/>
+                    <circle class="pin-core" r="6"/>
+                    <text class="pin-label" x="12" y="4">Prague</text>
+                  </g>
+
+                  <!-- Vienna -->
+                  <g class="map-pin-group" data-city-pin="vienna" transform="translate(290, 320)">
+                    <circle class="pin-pulse" r="16"/>
+                    <circle class="pin-core" r="6"/>
+                    <text class="pin-label" x="12" y="4">Vienna</text>
+                  </g>
+
+                  <!-- Warsaw -->
+                  <g class="map-pin-group" data-city-pin="warsaw" transform="translate(430, 190)">
+                    <circle class="pin-pulse" r="16"/>
+                    <circle class="pin-core" r="6"/>
+                    <text class="pin-label" x="12" y="4">Warsaw</text>
+                  </g>
+
+                  <!-- Lviv -->
+                  <g class="map-pin-group" data-city-pin="lviv" transform="translate(520, 290)">
+                    <circle class="pin-pulse" r="16"/>
+                    <circle class="pin-core" r="6"/>
+                    <text class="pin-label" x="12" y="4">Lviv</text>
+                  </g>
+
+                  <!-- Chernivtsi -->
+                  <g class="map-pin-group" data-city-pin="chernivtsi" transform="translate(550, 380)">
+                    <circle class="pin-pulse" r="16"/>
+                    <circle class="pin-core" r="6"/>
+                    <text class="pin-label" x="12" y="4">Chernivtsi</text>
+                  </g>
+
+                  <!-- Kyiv (Active Default) -->
+                  <g class="map-pin-group active" data-city-pin="kyiv" transform="translate(650, 250)">
+                    <circle class="pin-pulse" r="18"/>
+                    <circle class="pin-core" r="7"/>
+                    <text class="pin-label" x="14" y="4">Kyiv</text>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Map Detail Card -->
+              <div class="map-city-info" id="mapCityInfo">
+                <div class="info-row">
+                  <span class="info-title" id="infoCityTitle">Kyiv Central Dispatch</span>
+                  <span class="info-status" id="infoCityStatus">Available Fleet: 18</span>
+                </div>
+                <p class="info-address" id="infoCityAddress">Boryspil VIP Terminal • Mandarin Plaza Concierge Station</p>
+                <div class="info-actions">
+                  <button type="button" class="btn btn-sm btn-primary" id="mapBookCityBtn">Rent in Kyiv</button>
+                  <span class="info-crossborder">&#10003; Cross-border European transit permits available</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. TESTIMONIALS -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge">CLIENT ENDORSEMENTS</span>
+          <h2 class="section-title">THE VELORA EXPERIENCE</h2>
+          <p class="section-subtitle">Excellence recounted by discerning clients across Europe.</p>
+        </div>
+
+        <div class="testimonial-slider-container" data-reveal>
+          <div class="testimonial-slider" id="testimonialSlider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <blockquote class="testimonial-quote">
+                From the booking process to returning the car, everything felt effortless. The S-Class was immaculate, and having it delivered directly to my private terminal in Warsaw saved me an hour of transit time.
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar">DM</div>
+                <div class="author-details">
+                  <span class="author-name">Daniel M.</span>
+                  <span class="author-city">Warsaw, Poland</span>
+                  <span class="author-vehicle">Mercedes-Benz S-Class</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <blockquote class="testimonial-quote">
+                Exactly the level of service I expect when renting a premium vehicle. The Porsche 911 Carrera was in pristine condition, with high-spec options that made my Alpine trip unforgettable.
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar">AR</div>
+                <div class="author-details">
+                  <span class="author-name">Alexander R.</span>
+                  <span class="author-city">Vienna, Austria</span>
+                  <span class="author-vehicle">Porsche 911 Carrera</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <blockquote class="testimonial-quote">
+                During our executive delegation in Kyiv and Lviv, VELORA managed a multi-vehicle BMW 7 Series convoy. Flawless timekeeping, spotless interiors, and consummate professional conduct.
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar">EK</div>
+                <div class="author-details">
+                  <span class="author-name">Elena K.</span>
+                  <span class="author-city">Kyiv, Ukraine</span>
+                  <span class="author-vehicle">BMW 7 Series Executive</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="testimonial-slide">
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <blockquote class="testimonial-quote">
+                Rented the Range Rover Sport for a week-long journey through Central Europe. The cross-border documentation was completely arranged in advance. Truly a bespoke white-glove experience.
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar">MB</div>
+                <div class="author-details">
+                  <span class="author-name">Marcus B.</span>
+                  <span class="author-city">Prague, Czech Republic</span>
+                  <span class="author-vehicle">Range Rover Sport</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="slider-controls">
+            <button class="slider-btn prev-btn" id="prevTestimonialBtn" type="button" aria-label="Previous testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+
+            <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Testimonial slide navigation">
+              <!-- Rendered via JS -->
+            </div>
+
+            <button class="slider-btn next-btn" id="nextTestimonialBtn" type="button" aria-label="Next testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ ACCORDION -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header text-center" data-reveal>
+          <span class="section-badge">QUESTIONS &amp; POLICIES</span>
+          <h2 class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+          <p class="section-subtitle">Everything you need to know about our luxury rental process.</p>
+        </div>
+
+        <div class="faq-accordion-container" data-reveal>
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-question">What documents do I need?</span>
+              <span class="faq-indicator" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>To hire a VELORA vehicle, you must present a valid passport or national identity card, a valid driving licence held for at least two years, and a recognized credit card under your name. For international non-EU citizens, an International Driving Permit (IDP) may be requested depending on the travel route.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-question">Is a deposit required?</span>
+              <span class="faq-indicator" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Yes, a refundable security pre-authorization is held on your major credit card upon delivery. The amount typically ranges from €1,500 to €3,500 depending on the vehicle category (Luxury Sedan, SUV, or Super Sport). The hold is automatically released within 3–5 business days following safe vehicle return and check-in inspection.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-question">Can I rent a car for one day?</span>
+              <span class="faq-indicator" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Absolutely. We offer a minimum rental period of 24 hours. Single-day rentals include our full white-glove delivery to your hotel or airport terminal and standard comprehensive insurance coverage.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-question">Do you deliver vehicles to airports?</span>
+              <span class="faq-indicator" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Yes, airport delivery is one of our flagship signatures. Your dedicated concierge will meet you at the arrivals terminal or private aviation FBO lounge (including Boryspil, Chopin, Vienna Schwechat, or Václav Havel). You can be seated in your vehicle within 5 minutes of landing.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-question">Can I rent a car outside the city?</span>
+              <span class="faq-indicator" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Yes. All VELORA rentals allow intercity transit throughout Ukraine and across European Union countries. If you plan cross-border travel between Poland, the Czech Republic, Austria, and Ukraine, notify our concierge so we can prepare all required green cards, vignettes, and international border permissions beforehand.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 6 -->
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-question">What happens if I return the vehicle late?</span>
+              <span class="faq-indicator" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>We extend a complimentary 60-minute grace period. If your schedule changes significantly or your flight is delayed, notify your personal concierge manager via WhatsApp or phone. Returns beyond the grace period without notice are billed at the standard prorated hourly rate.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 7 -->
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-question">Can I extend my rental?</span>
+              <span class="faq-indicator" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Yes, extending your rental is seamless. Simply message your dedicated concierge at least 4 hours prior to your scheduled drop-off. If your current vehicle has an upcoming reservation, we can either extend it immediately or seamlessly upgrade/swap you to an equivalent luxury model at your location.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. FINAL CTA -->
+    <section class="final-cta-section" id="cta">
+      <div class="cta-media-wrapper">
+        <img 
+          src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85" 
+          alt="Dramatic rear tail-lights of a luxury performance vehicle on a dark highway" 
+          loading="lazy" 
+          class="cta-bg-img"
+        >
+        <div class="cta-overlay"></div>
+      </div>
+
+      <div class="container cta-container">
+        <div class="cta-content text-center" data-reveal>
+          <span class="section-badge">BEGIN YOUR EXPERIENCE</span>
+          <h2 class="cta-headline">READY TO DRIVE?</h2>
+          <p class="cta-subtext">Your next journey starts with the right car. Reserve online or connect with our European concierge desk immediately.</p>
+          <div class="cta-buttons">
+            <a href="#fleet" class="btn btn-primary btn-lg">Explore Fleet</a>
+            <button class="btn btn-outline btn-lg" id="ctaConciergeBtn" type="button">Contact Concierge</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 14. FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+          <a href="#hero" class="logo footer-logo">
+            <span class="logo-mark">V</span>
+            <span class="logo-brand">VELORA</span>
+          </a>
+          <p class="footer-tagline">&ldquo;Drive Beyond Ordinary.&rdquo;</p>
+          <p class="footer-mission">Premium mobility, thoughtfully delivered across Europe’s most distinguished metropolises.</p>
+          
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="footer-links-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#fleet">Fleet Catalog</a></li>
+            <li><a href="#experience">The Experience</a></li>
+            <li><a href="#services">Bespoke Services</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#locations">European Locations</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Hubs Column -->
+        <div class="footer-links-col">
+          <h4 class="footer-heading">European Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="#locations">Kyiv, Ukraine</a></li>
+            <li><a href="#locations">Lviv, Ukraine</a></li>
+            <li><a href="#locations">Chernivtsi, Ukraine</a></li>
+            <li><a href="#locations">Warsaw, Poland</a></li>
+            <li><a href="#locations">Prague, Czech Republic</a></li>
+            <li><a href="#locations">Vienna, Austria</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Concierge Contact -->
+        <div class="footer-contact-col">
+          <h4 class="footer-heading">Private Concierge</h4>
+          <div class="contact-card-mini">
+            <div class="contact-item">
+              <span class="contact-label">Telephone 24/7</span>
+              <a href="tel:+380000000000" class="contact-value">+38 000 000 0000</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Email Inquiries</span>
+              <a href="mailto:concierge@velora.example" class="contact-value">concierge@velora.example</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">VIP Response Time</span>
+              <span class="contact-value highlight">Under 15 minutes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 VELORA Premium Car Rental. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#" class="legal-link">Privacy Policy</a>
+          <span class="separator">•</span>
+          <a href="#" class="legal-link">Terms of Service</a>
+          <span class="separator">•</span>
+          <a href="#" class="legal-link">Rental Agreement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button class="back-to-top" id="backToTopBtn" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- ================= MODALS ================= -->
+
+  <!-- 1. VEHICLE DETAILS MODAL (FULL LIGHTBOX) -->
+  <div class="modal-overlay" id="vehicleModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalVehicleTitle">
+    <div class="modal-dialog modal-vehicle-dialog">
+      <button class="modal-close-btn" id="closeVehicleModalBtn" type="button" aria-label="Close modal">&times;</button>
+      
+      <div class="vehicle-modal-body">
+        <div class="vehicle-modal-media">
+          <img src="" alt="" id="modalVehicleImg" class="modal-car-img">
+          <div class="modal-car-badge" id="modalVehicleCategory">Luxury Sedan</div>
+        </div>
+
+        <div class="vehicle-modal-content">
+          <div class="modal-title-area">
+            <span class="modal-subtitle" id="modalVehicleSubtitle">Flagship European Edition</span>
+            <h2 class="modal-car-name" id="modalVehicleTitle">Mercedes-Benz S-Class</h2>
+            <div class="modal-price-tag">
+              <span class="modal-price-amount" id="modalVehiclePrice">€180</span>
+              <span class="modal-price-period">/ day</span>
+            </div>
+          </div>
+
+          <p class="modal-car-desc" id="modalVehicleDesc">
+            The undisputed gold standard of automotive luxury. Engineered for effortless silence, sovereign comfort, and effortless power delivery.
+          </p>
+
+          <!-- Specifications Table / Grid -->
+          <div class="specs-grid-container">
+            <h4 class="specs-heading">Technical Specifications</h4>
+            <div class="specs-grid" id="modalVehicleSpecsGrid">
+              <!-- Dynamically Populated -->
+            </div>
+          </div>
+
+          <!-- Rental Conditions Summary -->
+          <div class="modal-perks">
+            <div class="perk-pill">&#10003; 250 km / day included</div>
+            <div class="perk-pill">&#10003; Comprehensive Zero-Deductible Cover</div>
+            <div class="perk-pill">&#10003; Airport / Hotel VIP Handover</div>
+          </div>
+
+          <!-- Action Button -->
+          <div class="modal-footer-actions">
+            <button class="btn btn-primary btn-block" id="modalRequestVehicleBtn" type="button">
+              Request This Vehicle
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. QUICK AVAILABILITY CONFIRMATION MODAL -->
+  <div class="modal-overlay" id="availabilityModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="availModalTitle">
+    <div class="modal-dialog modal-sm text-center">
+      <button class="modal-close-btn" id="closeAvailModalBtn" type="button" aria-label="Close modal">&times;</button>
+      
+      <div class="status-icon-circle success">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#c8a97e" stroke-width="2">
+          <path d="M20 6 9 17l-5-5"/>
+        </svg>
+      </div>
+
+      <span class="section-badge">DISPATCH CONFIRMED</span>
+      <h2 class="modal-heading" id="availModalTitle">Availability Request Received</h2>
+      <p class="modal-subtext">Our concierge will contact you shortly.</p>
+
+      <div class="availability-summary" id="availSummaryContent">
+        <!-- Dynamically filled with selected dates & city -->
+      </div>
+
+      <div class="concierge-notice">
+        <div class="notice-icon">&#9201;</div>
+        <div class="notice-text">Average concierge response time is <strong>under 15 minutes</strong>. A private booking link will be sent to your contact details.</div>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="availDoneBtn" type="button">Understood</button>
+    </div>
+  </div>
+
+  <!-- 3. FULL RESERVATION / REQUEST MODAL -->
+  <div class="modal-overlay" id="reservationModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+    <div class="modal-dialog modal-md">
+      <button class="modal-close-btn" id="closeReserveModalBtn" type="button" aria-label="Close modal">&times;</button>
+      
+      <!-- FORM VIEW -->
+      <div id="reservationFormView">
+        <div class="modal-header">
+          <span class="section-badge">VIP RESERVATION</span>
+          <h2 class="modal-heading" id="reserveModalTitle">Request a Vehicle</h2>
+          <p class="modal-subtext">Submit your details and our senior mobility concierge will confirm vehicle allocation.</p>
+        </div>
+
+        <form class="reservation-form" id="fullReservationForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resName" class="form-label">Full Name *</label>
+              <input type="text" id="resName" name="name" class="form-control" placeholder="e.g. Alexander von Berg" required>
+              <span class="form-error">Please enter your full name</span>
+            </div>
+
+            <div class="form-group">
+              <label for="resPhone" class="form-label">Phone / WhatsApp *</label>
+              <input type="tel" id="resPhone" name="phone" class="form-control" placeholder="+380 50 123 4567" required>
+              <span class="form-error">Please enter a valid telephone number</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resEmail" class="form-label">Email Address *</label>
+              <input type="email" id="resEmail" name="email" class="form-control" placeholder="alexander@example.com" required>
+              <span class="form-error">Please enter a valid email address</span>
+            </div>
+
+            <div class="form-group">
+              <label for="resVehicle" class="form-label">Select Vehicle *</label>
+              <div class="select-wrapper">
+                <select id="resVehicle" name="vehicle" class="form-control" required>
+                  <option value="Mercedes-Benz S-Class">Mercedes-Benz S-Class (from €180/day)</option>
+                  <option value="BMW 7 Series">BMW 7 Series (from €195/day)</option>
+                  <option value="Porsche 911 Carrera">Porsche 911 Carrera (from €290/day)</option>
+                  <option value="Range Rover Sport">Range Rover Sport (from €220/day)</option>
+                  <option value="Mercedes-AMG GT">Mercedes-AMG GT (from €340/day)</option>
+                  <option value="BMW M5 Competition">BMW M5 Competition (from €260/day)</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resPickupCity" class="form-label">Pick-up Location *</label>
+              <div class="select-wrapper">
+                <select id="resPickupCity" name="pickupCity" class="form-control" required>
+                  <option value="Kyiv">Kyiv (Boryspil / Zhulyany / City Center)</option>
+                  <option value="Lviv">Lviv (Airport / Grand Hotel Lviv)</option>
+                  <option value="Chernivtsi">Chernivtsi (VIP Terminal)</option>
+                  <option value="Warsaw">Warsaw (Chopin Airport VIP)</option>
+                  <option value="Prague">Prague (Václav Havel Airport)</option>
+                  <option value="Vienna">Vienna (Schwechat Airport)</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="resDropoffCity" class="form-label">Return Location *</label>
+              <div class="select-wrapper">
+                <select id="resDropoffCity" name="dropoffCity" class="form-control" required>
+                  <option value="Same as Pick-up">Same as Pick-up Location</option>
+                  <option value="Kyiv">Kyiv</option>
+                  <option value="Lviv">Lviv</option>
+                  <option value="Chernivtsi">Chernivtsi</option>
+                  <option value="Warsaw">Warsaw</option>
+                  <option value="Prague">Prague</option>
+                  <option value="Vienna">Vienna</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resStartDate" class="form-label">Pick-up Date *</label>
+              <input type="date" id="resStartDate" name="startDate" class="form-control" required>
+              <span class="form-error">Please choose a valid start date</span>
+            </div>
+
+            <div class="form-group">
+              <label for="resEndDate" class="form-label">Return Date *</label>
+              <input type="date" id="resEndDate" name="endDate" class="form-control" required>
+              <span class="form-error">Return date must be on or after pick-up date</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="resSpecialNotes" class="form-label">Special Inquiries / Flight Number (Optional)</label>
+            <textarea id="resSpecialNotes" name="notes" rows="2" class="form-control" placeholder="Flight number, child seat requirement, cross-border itinerary..."></textarea>
+          </div>
+
+          <div class="form-submit-group">
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitReservationBtn">
+              Confirm Reservation Request
+            </button>
+            <p class="form-disclaimer">No immediate card charge. We verify vehicle scheduling and send secure checkout documentation via your concierge.</p>
+          </div>
+        </form>
+      </div>
+
+      <!-- SUCCESS CONFIRMATION RECEIPT VIEW -->
+      <div id="reservationSuccessView" class="reservation-success hidden text-center">
+        <div class="status-icon-circle success">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c8a97e" stroke-width="2">
+            <path d="M20 6 9 17l-5-5"/>
+          </svg>
+        </div>
+
+        <span class="section-badge">VIP CONFIRMATION</span>
+        <h2 class="modal-heading">Reservation Request Confirmed</h2>
+        <p class="modal-subtext">Our senior mobility concierge is preparing your itinerary.</p>
+
+        <div class="receipt-card" id="receiptSummaryCard">
+          <div class="receipt-header">
+            <span class="receipt-ref-label">Booking Reference:</span>
+            <span class="receipt-ref-code" id="receiptRefNumber">#VEL-8492</span>
+          </div>
+          <div class="receipt-details" id="receiptDetailsBody">
+            <!-- Populated on submit -->
+          </div>
+        </div>
+
+        <div class="concierge-notice">
+          <div class="notice-icon">&#9993;</div>
+          <div class="notice-text">
+            A confirmation overview and VIP handover briefing has been prepared. Our direct desk will ring you within <strong>15 minutes</strong>.
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="closeSuccessReceiptBtn" type="button">Close Overview</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
